@@ -47,14 +47,14 @@ export default function LandingPage() {
       title="Premium Lawncare for Your Home"
       description="We specialize in keeping your yard looking pristine, healthy, and vibrant throughout the seasons. Experience the G&S difference."
       testimonials={[
-        { name: "Alice Miller", handle: "@alicem", testimonial: "Best lawncare service I've ever had. Truly professional.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg", imageAlt: "professional lawn mower maintenance" },
-        { name: "Bob Smith", handle: "@bobsmith", testimonial: "Reliable and precise. My lawn has never looked better.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg", imageAlt: "professional lawn mower maintenance" },
-        { name: "Carol White", handle: "@cwhite", testimonial: "G&S transformed our yard. Highly recommend their services.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg", imageAlt: "professional lawn mower maintenance" },
-        { name: "David Brown", handle: "@dbrown", testimonial: "Consistent quality every single week. Fantastic.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg", imageAlt: "professional lawn mower maintenance" },
-        { name: "Eve Davis", handle: "@edavis", testimonial: "Professional, punctual, and highly skilled team.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg", imageAlt: "professional lawn mower maintenance" },
+        { name: "Alice Miller", handle: "@alicem", testimonial: "Best lawncare service I've ever had. Truly professional.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg?_wi=1", imageAlt: "professional lawn mower maintenance" },
+        { name: "Bob Smith", handle: "@bobsmith", testimonial: "Reliable and precise. My lawn has never looked better.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg?_wi=1", imageAlt: "professional lawn mower maintenance" },
+        { name: "Carol White", handle: "@cwhite", testimonial: "G&S transformed our yard. Highly recommend their services.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg?_wi=1", imageAlt: "professional lawn mower maintenance" },
+        { name: "David Brown", handle: "@dbrown", testimonial: "Consistent quality every single week. Fantastic.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg?_wi=1", imageAlt: "professional lawn mower maintenance" },
+        { name: "Eve Davis", handle: "@edavis", testimonial: "Professional, punctual, and highly skilled team.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=1", imageAlt: "professional lawn mower maintenance" },
       ]}
       buttons={[{ text: "Get a Quote", href: "#contact" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg?_wi=2"
       mediaAnimation="slide-up"
       avatars={[
         { src: "http://img.b2bpic.net/free-photo/detail-group-green-leaves_23-2148211865.jpg", alt: "Detail of group of green leaves" },
@@ -132,10 +132,10 @@ export default function LandingPage() {
       <TestimonialCardTwelve
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Sarah J.", imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg" },
-        { id: "2", name: "Mark L.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg" },
-        { id: "3", name: "Elena R.", imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg" },
-        { id: "4", name: "David W.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg" },
+        { id: "1", name: "Sarah J.", imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg?_wi=2" },
+        { id: "2", name: "Mark L.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg?_wi=2" },
+        { id: "3", name: "Elena R.", imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg?_wi=2" },
+        { id: "4", name: "David W.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=2" },
         { id: "5", name: "Linda P.", imageSrc: "http://img.b2bpic.net/free-photo/father-son-together-outdoors_23-2148098350.jpg" },
       ]}
       cardTitle="Client Voices"
