@@ -66,7 +66,7 @@ export default function LandingPage() {
           handle: "@alicem",
           testimonial: "Best lawncare service I've ever had. Truly professional.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg?_wi=1",
           imageAlt: "professional lawn mower maintenance",
         },
         {
@@ -74,7 +74,7 @@ export default function LandingPage() {
           handle: "@bobsmith",
           testimonial: "Reliable and precise. My lawn has never looked better.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg?_wi=1",
           imageAlt: "professional lawn mower maintenance",
         },
         {
@@ -82,7 +82,7 @@ export default function LandingPage() {
           handle: "@cwhite",
           testimonial: "G&S transformed our yard. Highly recommend their services.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg?_wi=1",
           imageAlt: "professional lawn mower maintenance",
         },
         {
@@ -90,7 +90,7 @@ export default function LandingPage() {
           handle: "@dbrown",
           testimonial: "Consistent quality every single week. Fantastic.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg?_wi=1",
           imageAlt: "professional lawn mower maintenance",
         },
         {
@@ -98,7 +98,7 @@ export default function LandingPage() {
           handle: "@edavis",
           testimonial: "Professional, punctual, and highly skilled team.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=1",
           imageAlt: "professional lawn mower maintenance",
         },
       ]}
@@ -108,7 +108,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg?_wi=2"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -210,7 +210,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-fresh-grass-with-leaves_1137-209.jpg?_wi=3",
           imageAlt: "lawn mowing service professional equipment",
         },
         {
@@ -230,7 +230,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg?_wi=2",
           imageAlt: "lawn mowing service professional equipment",
         },
         {
@@ -250,7 +250,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg?_wi=2",
           imageAlt: "lawn mowing service professional equipment",
         },
       ]}
@@ -326,22 +326,22 @@ export default function LandingPage() {
         {
           id: "1",
           name: "Sarah J.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-u-outdoors-portrait-beautiful-joyful-hispanic-man-blue-shirt-smiling-with-teeth-holding-pot-with-microgreens-working-garden_176420-19929.jpg?_wi=3",
         },
         {
           id: "2",
           name: "Mark L.",
-          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-enjoying-music_23-2148602721.jpg?_wi=3",
         },
         {
           id: "3",
           name: "Elena R.",
-          imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/suburban-housing-garden_53876-30332.jpg?_wi=2",
         },
         {
           id: "4",
           name: "David W.",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=2",
         },
         {
           id: "5",
